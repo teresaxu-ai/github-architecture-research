@@ -155,6 +155,16 @@ npm run dev
 
 ---
 
+## Contributors
+
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+| | |
+|---|---|
+| [<img src="https://github.com/teresaxu-ai.png" width="60px;"/><br /><sub><b>teresaxu-ai</b></sub>](https://github.com/teresaxu-ai) | Author & Maintainer |
+<!-- ALL-CONTRIBUTORS-LIST:END -->
+
+---
+
 ## License
 
 MIT
